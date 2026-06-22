@@ -1,0 +1,57 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+}
+
+.shell {
+  min-height: 100dvh;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.sdui-grid {
+  display: grid;
+  width: 100%;
+  gap: 16px;
+}
+
+.sdui-grid--hidden {
+  display: none;
+}
+
+.status {
+  display: grid;
+  place-items: center;
+  min-height: calc(100dvh - 48px);
+  color: #475569;
+}
+
+.status--error {
+  align-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.status--error h1,
+.status--error p {
+  margin: 0;
+}
+
+.status--error button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #1d4ed8;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .shell {
+    padding: 16px;
+  }
+
+  .sdui-grid {
+    overflow-x: auto;
+  }
+}
